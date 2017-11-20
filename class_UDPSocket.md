@@ -1,1 +1,44 @@
-class_UDPSocket
+## class UDPSocket
+
+#### 命名空间
+
+- ce30_driver
+
+#### 成员函数
+
+##### UDPSocket
+
+```c++
+UDPSocket(const std::string& ip = "192.168.1.80", uint16_t port = 2368);
+```
+
+**说明**
+
+- 构造函数
+
+**参数**
+
+- `ip` ：传感器地址
+- `port` ：传感器端口
+
+**返回值**
+
+- 无
+
+##### ~UDPSocket
+
+```
+~UDPSocket();
+```
+
+**说明**
+
+- 析构函数
+
+**参数**
+
+- 无
+
+返回值
+
+- 无
