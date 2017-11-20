@@ -60,6 +60,28 @@ int main() {
 }
 ```
 
+#### 接口描述
+
+- [class UDPSocket](class_udpsocket)
+- [enum class Diagnose](enum_class_diagnose)
+- [class Packet](class_packet)
+- [class ParsedPacket](class_parsedpacket)
+- [class Column](class_Column)
+- [class Channel](class Channel)
+- [class Scan](class_scan)
+- [struct VersionRequestPacket](struct_versionrequestpacket)
+- [struct VersionResponsePacket](struct versionresponsepacket)
+- [struct SetIDRequestPacket]([struct_setidrequestpacket)
+- [struct SetIDResponsePacket](struct_setidresponsepacket)
+- [struct GetIDRequestPacket](struct_getidrequestpacket)
+- [struct GetIDResponsePacket](struct_getidresponsepacket)
+- [struct StampSyncRequestPacket](struct_StampSyncRequestPacket)
+- [struct StampSyncResponsePacket](struct_StampSyncResponsePacket)
+- [struct StartRequestPacket](struct_StartRequestPacket)
+- [function GetVersion](function_GetVersion)
+- [function GetDeviceID](function_GetDeviceID)
+- [function SetDeviceID](function_SetDeviceID)
+
 #### 附录
 
 - [通信协议](通信协议)
