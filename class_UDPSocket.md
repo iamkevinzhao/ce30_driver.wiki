@@ -81,6 +81,7 @@ Diagnose GetPacket(PacketBase& pkt, const double time_offset = 0.0);
 **说明**
 
 - 接收包
+- 调用前需先成功执行`Connect` 函数
 
 **参数**
 
@@ -103,6 +104,7 @@ Diagnose SendPacket(const PacketBase& packet);
 **说明**
 
 - 发送包
+- 调用前需先成功执行`Connect` 函数
 
 **参数**
 
