@@ -67,7 +67,7 @@ Diagnose Connect();
 
 **返回值**
 
-- Diagnose诊断；关于Diagnose，[详见](enum_class_Diagnose)
+- Diagnose诊断；详见[Diagnose](enum_class_Diagnose)
 
 ---
 
