@@ -33,7 +33,7 @@ UDPSocket(const std::string& ip = "192.168.1.80", uint16_t port = 2368);
 
 **~UDPSocket** 
 
-```
+```c++
 ~UDPSocket();
 ```
 
@@ -53,7 +53,7 @@ UDPSocket(const std::string& ip = "192.168.1.80", uint16_t port = 2368);
 
 **Connect**
 
-```
+```c++
 Diagnose Connect();
 ```
 
@@ -67,7 +67,48 @@ Diagnose Connect();
 
 **返回值**
 
-- Diagnose诊断；详见[Diagnose](enum_class_Diagnose)
+- Diagnose诊断
+- 当返回`Diagnose::connect_successful` 时，代表成功；详见[Diagnose](enum_class_Diagnose)
 
 ---
 
+**GetPacket**
+
+```c++
+Diagnose GetPacket(PacketBase& pkt, const double time_offset = 0.0);
+```
+
+**说明**
+
+- 接收包
+
+**参数**
+
+- `pkt` ：以[PacketBase](class_PacketBase)为基类的包类型，如[Packet](class_Packet)、[VersionResponsePacket](class VersionResponsePacket)等
+- `time_offset` （暂不支持）：时间戳偏移量，单位 秒
+
+**返回值**
+
+- Diagnose诊断
+- 当返回`Diagnose::receive_successful` 时，代表成功；详见[Diagnose](enum_class_Diagnose)
+
+---
+
+**SendPacket**
+
+```c++
+Diagnose SendPacket(const PacketBase& packet);
+```
+
+**说明**
+
+- 发送包
+
+**参数**
+
+- `pkt` ：以[PacketBase](class_PacketBase)为基类的包类型，如[StartRequestPacket](class_StartRequestPacket)、[VersionRequestPacket](class VersionRequestPacket)等
+
+**返回值**
+
+- Diagnose诊断
+- 当返回`Diagnose::send_successful` 时，代表成功；详见[Diagnose](enum_class_Diagnose)
