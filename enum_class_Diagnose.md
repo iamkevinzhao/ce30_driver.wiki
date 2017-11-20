@@ -57,5 +57,3 @@ send_fail = 10,
 ```
 send_successful = 11,
 ```
-
--
