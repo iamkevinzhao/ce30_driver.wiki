@@ -62,7 +62,7 @@ int main() {
 
 #### 接口描述
 
-- [class UDPSocket](class_udpsocket)
+- [class UDPSocket](class_UDPSocket)
 - [enum class Diagnose](enum_class_diagnose)
 - [class Packet](class_packet)
 - [class ParsedPacket](class_parsedpacket)
