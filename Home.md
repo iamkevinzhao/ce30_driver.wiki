@@ -1,1 +1,62 @@
-# CE30驱动开发接口
+## CE30驱动开发接口
+
+#### 推荐配置
+
+- Window 10 64位 或 Ubuntu 16.04 x86_64
+- Boost 1.65.0
+- CMake 2.8.1
+- MSVC 2015 64位 或 GCC 7.2
+- C++11
+
+#### 应用示例
+
+```c++
+#include <ce30_driver/udp_socket.h>
+#include <iostream>
+
+using namespace std;
+using namespace ce30_driver;
+
+int main() {
+  // 建立Socket
+  UDPSocket socket;
+  if (socket.Connect() != Diagnose::connect_successful) {
+    cerr << "Connection Failed" << endl;
+    return -1;
+  }
+  
+  // 发出数据接收请求
+  StartRequestPacket start_request;
+  socket.SendPacket(start_request);
+  
+  while (true) {
+   	// 接收数据包
+    Packet packet;
+    if (socket.GetPacket(packet) != Diagnose::receive_successful) {
+      continue;
+    }
+    
+    // 解析数据包
+    unique_ptr<ParsedPacket> parsed = packet.Parse();
+    if (parsed) {
+      // 打印所有列
+      for (Column& column : parsed->columns) {
+        // 打印列数据
+        
+        // 打印横向角
+        cout << column.azimuth << endl;
+        
+        // 打印列上的每个感光元数据
+        for (Channel& channel : column.channels) {
+          // 打印（距离，光强）
+          cout << "(" << channel.distance << ", " << channel.amplitude << ") ";
+        }
+        cout << endl;
+      }
+    } else {
+      cerr << "Unable to Parse" << endl;
+    }
+  }
+}
+```
+
