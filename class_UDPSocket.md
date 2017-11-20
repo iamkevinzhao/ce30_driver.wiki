@@ -48,3 +48,26 @@ UDPSocket(const std::string& ip = "192.168.1.80", uint16_t port = 2368);
 返回值
 
 - 无
+
+---
+
+**Connect**
+
+```
+Diagnose Connect();
+```
+
+**说明**
+
+- 建立Socket
+
+**参数**
+
+- 无
+
+**返回值**
+
+- Diagnose诊断；关于Diagnose，[详见](enum_class_Diagnose)
+
+---
+
