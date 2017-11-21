@@ -63,10 +63,10 @@ int main() {
 #### 接口描述
 
 - [class UDPSocket](class_UDPSocket)
-- [enum class Diagnose](enum_class_diagnose)
+- [enum class Diagnose](enum_class_Diagnose)
 - [struct PacketBase](struct_PacketBase)
-- [struct Packet](struct_packet)
-- [struct ParsedPacket](struct_parsedpacket)
+- [struct Packet](struct_Packet)
+- [struct ParsedPacket](struct_ParsedPacket)
 - [struct Column](struct_Column)
 - [struct Channel](struct_Channel)
 - [class Scan](class_scan)

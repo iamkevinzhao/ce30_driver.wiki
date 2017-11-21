@@ -40,9 +40,12 @@ virtual ~PacketBase();
 std::chrono::high_resolution_clock::time_point stamp;
 ```
 
+- 收到该包时的时间戳
+
 **data**
 
 ```
 std::vector<unsigned char> data;
 ```
 
+- 数据包
