@@ -14,10 +14,10 @@
 
 #### 成员函数
 
-**Packet**
+**VersionRequestPacket**
 
-```
-Packet();
+```c++
+VersionRequestPacket();
 ```
 
 **说明**
@@ -31,23 +31,3 @@ Packet();
 返回值
 
 - 无
-
-------
-
-**Parse**
-
-```c++
-std::unique_ptr<ParsedPacket> Parse();
-```
-
-**说明**
-
-- 解析该包
-
-**参数**
-
-- 无
-
-**返回值**
-
-- 指向解析包[ParsedPacket](struct_ParsedPacket)的unique_ptr；若解析失败，则unique_ptr无效
