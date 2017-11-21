@@ -64,6 +64,7 @@ int main() {
 
 - [class UDPSocket](class_UDPSocket)
 - [enum class Diagnose](enum_class_diagnose)
+- [class PacketBase](class_PacketBase)
 - [class Packet](class_packet)
 - [class ParsedPacket](class_parsedpacket)
 - [class Column](class_Column)

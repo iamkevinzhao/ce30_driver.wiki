@@ -85,7 +85,7 @@ Diagnose GetPacket(PacketBase& pkt, const double time_offset = 0.0);
 
 **参数**
 
-- `pkt` ：以[PacketBase](class_PacketBase)为基类的包类型，如[Packet](class_Packet)、[VersionResponsePacket](class_VersionResponsePacket)等
+- `pkt` ：以[PacketBase](struct_PacketBase)为基类的包类型，如[Packet](struct_Packet)、[VersionResponsePacket](struct_VersionResponsePacket)等
 - `time_offset` （暂不支持）：时间戳偏移量，单位 秒
 
 **返回值**
@@ -108,7 +108,7 @@ Diagnose SendPacket(const PacketBase& packet);
 
 **参数**
 
-- `pkt` ：以[PacketBase](class_PacketBase)为基类的包类型，如[StartRequestPacket](class_StartRequestPacket)、[VersionRequestPacket](class_VersionRequestPacket)等
+- `pkt` ：以[PacketBase](struct_PacketBase)为基类的包类型，如[StartRequestPacket](struct_StartRequestPacket)、[VersionRequestPacket](struct_VersionRequestPacket)等
 
 **返回值**
 
