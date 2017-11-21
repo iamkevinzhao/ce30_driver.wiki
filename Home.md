@@ -69,19 +69,20 @@ int main() {
 - [struct ParsedPacket](struct_ParsedPacket)
 - [struct Column](struct_Column)
 - [struct Channel](struct_Channel)
-- [class Scan](class_scan)
-- [struct VersionRequestPacket](struct_versionrequestpacket)
+- [class Scan](class_Scan) （暂未开放）
+- [struct VersionRequestPacket](struct_VersionRequestPacket)
 - [struct VersionResponsePacket](struct_VersionResponsePacket)
-- [struct SetIDRequestPacket]([struct_setidrequestpacket)
-- [struct SetIDResponsePacket](struct_setidresponsepacket)
-- [struct GetIDRequestPacket](struct_getidrequestpacket)
-- [struct GetIDResponsePacket](struct_getidresponsepacket)
-- [struct StampSyncRequestPacket](struct_StampSyncRequestPacket)
-- [struct StampSyncResponsePacket](struct_StampSyncResponsePacket)
+- [struct SetIDRequestPacket]([struct_SetIDRequestPacket)
+- [struct SetIDResponsePacket](struct_SetIDResponsePacket)
+- [struct GetIDRequestPacket](struct_GetIDRequestPacket)
+- [struct GetIDResponsePacket](struct_GetIDResponsePacket)
+- [struct StampSyncRequestPacket](struct_StampSyncRequestPacket) （暂未开放）
+- [struct StampSyncResponsePacket](struct_StampSyncResponsePacket) （暂未开放）
 - [struct StartRequestPacket](struct_StartRequestPacket) 
-- [function GetVersion](function_GetVersion)
-- [function GetDeviceID](function_GetDeviceID)
-- [function SetDeviceID](function_SetDeviceID)
+- [struct StopRequestPacket](struct_StopRequestPacket) （暂未开放）
+- [function GetVersion](function_GetVersion) （暂未开放）
+- [function GetDeviceID](function_GetDeviceID) （暂未开放）
+- [function SetDeviceID](function_SetDeviceID) （暂未开放）
 
 #### 附录
 
