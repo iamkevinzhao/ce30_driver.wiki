@@ -1,5 +1,10 @@
 ## CE30驱动开发库
 
+#### 版本号
+
+- v1.0.0
+- [历史版本](历史版本) 
+
 #### 推荐配置
 
 - Ubuntu 16.04 x86_64
@@ -72,7 +77,7 @@ int main() {
 - [class Scan](class_Scan) （暂未开放）
 - [struct VersionRequestPacket](struct_VersionRequestPacket)
 - [struct VersionResponsePacket](struct_VersionResponsePacket)
-- [struct SetIDRequestPacket]([struct_SetIDRequestPacket)
+- [struct SetIDRequestPacket](struct_SetIDRequestPacket)
 - [struct SetIDResponsePacket](struct_SetIDResponsePacket)
 - [struct GetIDRequestPacket](struct_GetIDRequestPacket)
 - [struct GetIDResponsePacket](struct_GetIDResponsePacket)
