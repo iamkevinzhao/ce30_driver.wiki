@@ -1,5 +1,7 @@
 ## struct Channel
 
+- 感光元数据
+
 #### 定义文件
 
 - ce30_driver/packet.h

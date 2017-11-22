@@ -1,5 +1,7 @@
 ## struct SetIDRequestPacket
 
+- 设置雷达ID请求包
+
 #### 定义文件
 
 - ce30_driver/packet.h
@@ -17,7 +19,7 @@
 **SetIDRequestPacket**
 
 ```c++
-SetIDRequestPacket(const int& id);
+SetIDRequestPacket(const int8_t& id);
 ```
 
 **说明**

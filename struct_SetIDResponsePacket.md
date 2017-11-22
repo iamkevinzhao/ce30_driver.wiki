@@ -1,5 +1,7 @@
 ## struct SetIDResponsePacket
 
+- 设置雷达ID响应包
+
 #### 定义文件
 
 - ce30_driver/packet.h

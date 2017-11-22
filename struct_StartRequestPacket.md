@@ -1,5 +1,7 @@
 ## struct StartRequestPacket
 
+- 启动测距请求包
+
 #### 定义文件
 
 - ce30_driver/packet.h

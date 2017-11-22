@@ -2,16 +2,16 @@
 
 #### 版本号
 
-- v1.0.0
+- v1.0.1
 - [历史版本](历史版本) 
 - [未来版本](未来版本) 
 
 #### 推荐配置
 
-- Ubuntu 16.04 x86_64
+- Ubuntu 16.04 x86_64 或 Windows 7 64位
 - Boost 1.65.0
 - CMake 2.8.1
-- GCC 7.2
+- GCC 7.2 或 MSVC 2015 64位
 - C++11
 
 #### 应用示例
@@ -31,7 +31,7 @@ int main() {
     return -1;
   }
   
-  // 发出数据接收请求
+  // 请求开始测距
   StartRequestPacket start_request;
   socket.SendPacket(start_request);
   
@@ -63,6 +63,10 @@ int main() {
       cerr << "Unable to Parse" << endl;
     }
   }
+  
+  // 请求停止测距
+  StopRequestPacket stop_request;
+  socket.SendPacket(stop_request);
 }
 ```
 
@@ -75,20 +79,14 @@ int main() {
 - [struct ParsedPacket](struct_ParsedPacket)
 - [struct Column](struct_Column)
 - [struct Channel](struct_Channel)
-- [class Scan](class_Scan) （暂未开放）
 - [struct VersionRequestPacket](struct_VersionRequestPacket)
 - [struct VersionResponsePacket](struct_VersionResponsePacket)
 - [struct SetIDRequestPacket](struct_SetIDRequestPacket)
 - [struct SetIDResponsePacket](struct_SetIDResponsePacket)
 - [struct GetIDRequestPacket](struct_GetIDRequestPacket)
 - [struct GetIDResponsePacket](struct_GetIDResponsePacket)
-- [struct StampSyncRequestPacket](struct_StampSyncRequestPacket) （暂未开放）
-- [struct StampSyncResponsePacket](struct_StampSyncResponsePacket) （暂未开放）
 - [struct StartRequestPacket](struct_StartRequestPacket) 
-- [struct StopRequestPacket](struct_StopRequestPacket) （暂未开放）
-- [function GetVersion](function_GetVersion) （暂未开放）
-- [function GetDeviceID](function_GetDeviceID) （暂未开放）
-- [function SetDeviceID](function_SetDeviceID) （暂未开放）
+- [struct StopRequestPacket](struct_StopRequestPacket) 
 
 #### 附录
 

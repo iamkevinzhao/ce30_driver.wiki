@@ -1,5 +1,7 @@
 ## enum class Diagnose
 
+- UDP收发诊断
+
 #### 定义文件
 
 - ce30_driver/udp_socket.h

@@ -1,5 +1,7 @@
 ## struct VersionRequestPacket
 
+- 获取版本号请求包
+
 #### 定义文件
 
 - ce30_driver/packet.h
