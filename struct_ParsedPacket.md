@@ -52,4 +52,4 @@ double time_stamp;
 std::vector<Column> columns;
 ```
 
-- 该包内所有数据块（关于数据块的概念，详见[通信协议](通信协议)）
+- 该包内所有数据块（关于数据块的概念，详见[通信协议](https://github.com/codincodee/ce30_driver/blob/master/doc/ce30_udp_protocol.md)）

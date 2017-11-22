@@ -42,7 +42,7 @@ Column();
 float azimuth;
 ```
 
-- 该数据块所在列的横向偏射角，单位 角度（关于数据块的概念，详见[通信协议](通信协议)）
+- 该数据块所在列的横向偏射角，单位 角度（关于数据块的概念，详见[通信协议](https://github.com/codincodee/ce30_driver/blob/master/doc/ce30_udp_protocol.md)）
 
 **channels**
 
@@ -51,4 +51,4 @@ std::vector<Channel> channels;
 ```
 
 - 该数据块的所有感光元数据（详见[Channel](struct_Channel)）
-- 关于感光元数据的概念，详见[通信协议](通信协议)
+- 关于感光元数据的概念，详见[通信协议](https://github.com/codincodee/ce30_driver/blob/master/doc/ce30_udp_protocol.md)
