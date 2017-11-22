@@ -91,5 +91,3 @@ int main() {
 #### 附录
 
 - [通信协议](通信协议)
-
-![test](https://github.com/googlecartographer/cartographer/blob/master/docs/source/high_level_system_overview.png)
