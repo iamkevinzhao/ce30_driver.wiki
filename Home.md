@@ -11,7 +11,7 @@
 - Ubuntu 16.04 x86_64 或 Windows 7 64位
 - Boost 1.65.0
 - CMake 2.8.1
-- GCC 7.2 或 MSVC 2015 64位
+- GCC-C++ 5.4.0 或 MSVC 2015 64位
 - C++11
 
 #### 应用示例
